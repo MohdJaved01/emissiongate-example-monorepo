@@ -9,7 +9,7 @@ variable "servers" {
 
 variable "instance_type" {
   type    = string
-  default = "m5.large"
+  default = "m5.xlarge"
 }
 
 resource "aws_launch_template" "web" {
